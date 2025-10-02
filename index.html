@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap"
+        rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <i class="fa-solid fa-newspaper"></i> iRead ข่าว
+    </div>
+    <nav>
+    <div class="category - filter">
+      <select id="category-select">
+        <option value="all">ทุกหมวดหมู่</option>
+        <option value="business">ธุรกิจ</option>
+        <option value="entertainment">บันเทิง</option>
+        <option value="health">สุขภาพ</option>
+        <option value="science">วิทยาศาสตร์</option>
+        <option value="sports">กีฬา</option>
+        <option value="technology">เทคโนโลยี</option>
+      </select>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>📰 iRead ข่าว</h1>
+    <div class="search-bar">
+      <input type="text" id="search-input" placeholder="ค้นหาข่าว...">
+      <button id="search-button"><i class="fa fa-search"></i> ค้นหา</button>
+    </div>
+    <div class="news-container" id="news-container">
+      <!-- ข่าวจะแสดงตรงนี้ -->
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
